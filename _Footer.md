@@ -1,0 +1,7 @@
+# Articles inside wiki below!
+
+## [Backend Routes](https://github.com/Miketuazon/edmBrite/wiki/backendRoutes.md)
+## [Feature List](https://github.com/Miketuazon/edmBrite/wiki/Feature-List)
+## [Schema](https://github.com/Miketuazon/edmBrite/wiki/Schema)
+## [User Stories](https://github.com/Miketuazon/edmBrite/wiki/User-Stories)
+## [Wireframes](https://github.com/Miketuazon/edmBrite/wiki/Wireframes)
