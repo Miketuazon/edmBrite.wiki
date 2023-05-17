@@ -45,6 +45,6 @@
 ## Bonus features
 ### Search
 * As a guest or logged in user, I want to be able to search for events based on location, date, genre, and event name.
-### Google Maps integration
-* As a guest or logged in user, I want to be able to see the event locations on a map.
+### edmtrain Integration
+* As a guest or logged in user, I want to be able to search for events if I provide city, state, zip code, longitude and/or latitude.
 * As an event owner, I want to display my event on a map.
