@@ -1,4 +1,4 @@
-# Articles
+# Useful links!
 
 ## [Backend Routes](https://github.com/Miketuazon/edmBrite/wiki/backendRoutes.md)
 ## [Feature List](https://github.com/Miketuazon/edmBrite/wiki/Feature-List)
