@@ -1,6 +1,6 @@
 # Schema
 
-![schema](https://imgur.com/kGh8oM4.png)
+![schema](https://imgur.com/FN7UY4C.png)
 
 <hr>
 
